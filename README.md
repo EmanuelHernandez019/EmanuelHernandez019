@@ -12,5 +12,5 @@ Bienvenido a mi perfil profesional. Encontraras algunas caracteristicas que me d
 -  [Proyectos](proyectos.md)
 -  [Idiomas](idiomas.md)
 ## 🧠Habilidades 
--  [Blandas](softskill.md)
+-  [Blandas](sofskill.md)
 -  [Tecnicas](devskill.md)
